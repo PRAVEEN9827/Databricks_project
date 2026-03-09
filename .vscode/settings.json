@@ -1,0 +1,8 @@
+{
+  "python.pythonPath": "/usr/bin/python3",
+  "databricks.sync.destination": "/Workspace/Users/${env:USER}/pyspark-project",
+  "databricks.sync.exclude": [
+    ".git",
+    "__pycache__"
+  ]
+}
